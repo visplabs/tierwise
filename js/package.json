@@ -23,7 +23,7 @@
     "@openfeature/web-sdk": "1.10.0",
     "ajv": "8.20.0",
     "fast-check": "4.10.2",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "yaml": "2.9.1"
   }
 }
